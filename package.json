@@ -7,7 +7,7 @@
   "publisher": "SuperNinjaCat5",
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "https://github.com/SuperNinjaCat5/broccoli"
   },
   "engines": {
     "vscode": "^1.105.0"
@@ -22,20 +22,8 @@
   "contributes": {
     "commands": [
       {
-        "command": "32-bit-unsigned-integer-clock.hello",
-        "title": "32 Bit Clock: Hello"
-      },
-      {
-        "command": "32-bit-unsigned-integer-clock.start-stopwatch",
-        "title": "32 Bit Clock: Start Stopwatch"
-      },
-      {
-        "command": "32-bit-unsigned-integer-clock.stop-stopwatch",
-        "title": "32 Bit Clock: Stop Stopwatch"
-      },
-      {
-        "command": "32-bit-unsigned-integer-clock.toggle-stopwatch",
-        "title": "32 Bit Clock: Toggle Stopwatch"
+        "command": "broccoli.toggle",
+        "title": "broccoli: toggle"
       }
     ]
   },
